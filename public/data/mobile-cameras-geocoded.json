@@ -1,5 +1,5 @@
 {
-  "generatedAt": "2026-12-23T00:22:51.166Z",
+  "generatedAt": "2026-12-23T23:31:13.206Z",
   "sourceFile": "Mobile Camera Locations - December 2026",
   "sourceUrl": "data/latest-mobile-camera-locations.xlsx",
   "upstreamSourceUrl": "https://www.vic.gov.au/sites/default/files/2026-12/Mobile-Camera-Locations-December-2026.xlsx",
@@ -24017,7 +24017,7 @@
       "suburb": "Ascot",
       "query": "Gillies Road, Ascot, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:46:25.330Z"
+      "attemptedAt": "2026-12-23T23:29:31.283Z"
     },
     {
       "id": "gillies-road-bald-hills-639",
@@ -24025,7 +24025,7 @@
       "suburb": "Bald Hills",
       "query": "Gillies Road, Bald Hills, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:46:26.782Z"
+      "attemptedAt": "2026-12-23T23:29:32.657Z"
     },
     {
       "id": "murray-valley-highway-barep-1302",
@@ -24033,7 +24033,7 @@
       "suburb": "Barep",
       "query": "Murray Valley Highway, Barep, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-23T00:03:10.233Z"
+      "attemptedAt": "2026-12-23T23:30:15.223Z"
     },
     {
       "id": "midland-highway-barkers-creek-1223",
@@ -24041,7 +24041,7 @@
       "suburb": "Barkers Creek",
       "query": "Midland Highway, Barkers Creek, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-23T00:01:11.391Z"
+      "attemptedAt": "2026-12-23T23:30:10.650Z"
     },
     {
       "id": "henty-highway-batchica-821",
@@ -24049,7 +24049,7 @@
       "suburb": "Batchica",
       "query": "Henty Highway, Batchica, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:50:59.140Z"
+      "attemptedAt": "2026-12-23T23:29:43.356Z"
     },
     {
       "id": "geelong-ballan-road-beremboke-631",
@@ -24057,7 +24057,7 @@
       "suburb": "Beremboke",
       "query": "Geelong-Ballan Road, Beremboke, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:46:14.492Z"
+      "attemptedAt": "2026-12-23T23:29:29.682Z"
     },
     {
       "id": "hamilton-highway-berrybank-772",
@@ -24065,7 +24065,7 @@
       "suburb": "Berrybank",
       "query": "Hamilton Highway, Berrybank, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:49:44.728Z"
+      "attemptedAt": "2026-12-23T23:29:37.032Z"
     },
     {
       "id": "mallee-highway-boorongie-north-1096",
@@ -24073,7 +24073,7 @@
       "suburb": "Boorongie North",
       "query": "Mallee Highway, Boorongie North, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:57:52.781Z"
+      "attemptedAt": "2026-12-23T23:29:57.434Z"
     },
     {
       "id": "belmore-road-box-hill-north-135",
@@ -24081,7 +24081,7 @@
       "suburb": "Box Hill North",
       "query": "Belmore Road, Box Hill North, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:33:54.888Z"
+      "attemptedAt": "2026-12-23T23:29:05.832Z"
     },
     {
       "id": "sunraysia-highway-bronzewing-1789",
@@ -24089,7 +24089,7 @@
       "suburb": "Bronzewing",
       "query": "Sunraysia Highway, Bronzewing, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-23T00:15:21.802Z"
+      "attemptedAt": "2026-12-23T23:30:45.396Z"
     },
     {
       "id": "western-freeway-buangor-1969",
@@ -24097,7 +24097,7 @@
       "suburb": "Buangor",
       "query": "Western Freeway, Buangor, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-23T00:19:51.023Z"
+      "attemptedAt": "2026-12-23T23:30:58.146Z"
     },
     {
       "id": "princes-freeway-bunyip-1510",
@@ -24105,7 +24105,7 @@
       "suburb": "Bunyip",
       "query": "Princes Freeway, Bunyip, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-23T00:08:24.803Z"
+      "attemptedAt": "2026-12-23T23:30:24.873Z"
     },
     {
       "id": "western-highway-burrumbeet-1981",
@@ -24113,7 +24113,7 @@
       "suburb": "Burrumbeet",
       "query": "Western Highway, Burrumbeet, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-23T00:20:09.254Z"
+      "attemptedAt": "2026-12-23T23:31:01.121Z"
     },
     {
       "id": "henty-highway-byrneville-818",
@@ -24121,7 +24121,7 @@
       "suburb": "Byrneville",
       "query": "Henty Highway, Byrneville, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:50:54.873Z"
+      "attemptedAt": "2026-12-23T23:29:38.486Z"
     },
     {
       "id": "prouses-road-california-gully-1565",
@@ -24129,7 +24129,7 @@
       "suburb": "California Gully",
       "query": "Prouses Road, California Gully, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-23T00:09:47.728Z"
+      "attemptedAt": "2026-12-23T23:30:32.677Z"
     },
     {
       "id": "loddon-valley-highway-canary-island-south-1042",
@@ -24137,7 +24137,7 @@
       "suburb": "Canary Island South",
       "query": "Loddon Valley Highway, Canary Island South, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:56:30.754Z"
+      "attemptedAt": "2026-12-23T23:29:55.926Z"
     },
     {
       "id": "mallee-highway-carina-1097",
@@ -24145,7 +24145,7 @@
       "suburb": "Carina",
       "query": "Mallee Highway, Carina, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:57:54.343Z"
+      "attemptedAt": "2026-12-23T23:29:59.010Z"
     },
     {
       "id": "chesterville-road-cheltenham-north-362",
@@ -24153,7 +24153,7 @@
       "suburb": "Cheltenham North",
       "query": "Chesterville Road, Cheltenham North, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:39:34.076Z"
+      "attemptedAt": "2026-12-23T23:29:19.076Z"
     },
     {
       "id": "western-highway-dahlen-1990",
@@ -24161,7 +24161,7 @@
       "suburb": "Dahlen",
       "query": "Western Highway, Dahlen, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-23T00:20:23.224Z"
+      "attemptedAt": "2026-12-23T23:31:07.313Z"
     },
     {
       "id": "melba-highway-devlin-bridge-1180",
@@ -24169,7 +24169,7 @@
       "suburb": "Devlin Bridge",
       "query": "Melba Highway, Devlin Bridge, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:59:58.745Z"
+      "attemptedAt": "2026-12-23T23:30:07.883Z"
     },
     {
       "id": "princes-highway-drumborg-1545",
@@ -24177,7 +24177,7 @@
       "suburb": "Drumborg",
       "query": "Princes Highway, Drumborg, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-23T00:09:17.593Z"
+      "attemptedAt": "2026-12-23T23:30:29.372Z"
     },
     {
       "id": "western-highway-drung-drung-south-1991",
@@ -24185,7 +24185,7 @@
       "suburb": "Drung Drung South",
       "query": "Western Highway, Drung Drung South, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-23T00:20:24.737Z"
+      "attemptedAt": "2026-12-23T23:31:08.856Z"
     },
     {
       "id": "ut-creek-road-eildon-1882",
@@ -24193,7 +24193,7 @@
       "suburb": "Eildon",
       "query": "UT Creek Road, Eildon, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-23T00:17:40.239Z"
+      "attemptedAt": "2026-12-23T23:30:53.770Z"
     },
     {
       "id": "todd-road-fishermens-bend-1842",
@@ -24201,7 +24201,7 @@
       "suburb": "Fishermens Bend",
       "query": "Todd Road, Fishermens Bend, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-23T00:16:40.179Z"
+      "attemptedAt": "2026-12-23T23:30:48.196Z"
     },
     {
       "id": "south-gippsland-highway-five-ways-1711",
@@ -24209,7 +24209,7 @@
       "suburb": "Five Ways",
       "query": "South Gippsland Highway, Five Ways, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-23T00:13:24.726Z"
+      "attemptedAt": "2026-12-23T23:30:39.167Z"
     },
     {
       "id": "hyland-highway-flynns-creek-upper-912",
@@ -24217,7 +24217,7 @@
       "suburb": "Flynns Creek Upper",
       "query": "Hyland Highway, Flynns Creek Upper, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:53:14.310Z"
+      "attemptedAt": "2026-12-23T23:29:47.997Z"
     },
     {
       "id": "sunraysia-highway-gama-1786",
@@ -24225,7 +24225,7 @@
       "suburb": "Gama",
       "query": "Sunraysia Highway, Gama, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-23T00:15:17.775Z"
+      "attemptedAt": "2026-12-23T23:30:43.846Z"
     },
     {
       "id": "fyansford-gheringhap-road-gheringhap-617",
@@ -24233,7 +24233,7 @@
       "suburb": "Gheringhap",
       "query": "Fyansford-Gheringhap Road, Gheringhap, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:45:52.739Z"
+      "attemptedAt": "2026-12-23T23:29:28.300Z"
     },
     {
       "id": "midland-highway-gheringhap-1214",
@@ -24241,7 +24241,7 @@
       "suburb": "Gheringhap",
       "query": "Midland Highway, Gheringhap, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-23T00:00:58.039Z"
+      "attemptedAt": "2026-12-23T23:30:09.198Z"
     },
     {
       "id": "wallan-road-glenvale-1910",
@@ -24249,7 +24249,7 @@
       "suburb": "Glenvale",
       "query": "Wallan Road, Glenvale, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-23T00:18:23.973Z"
+      "attemptedAt": "2026-12-23T23:30:55.359Z"
     },
     {
       "id": "inglis-street-golden-square-918",
@@ -24257,7 +24257,7 @@
       "suburb": "Golden Square",
       "query": "Inglis Street, Golden Square, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:53:23.242Z"
+      "attemptedAt": "2026-12-23T23:29:49.592Z"
     },
     {
       "id": "hopkins-highway-grassmere-871",
@@ -24265,7 +24265,7 @@
       "suburb": "Grassmere",
       "query": "Hopkins Highway, Grassmere, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:52:13.782Z"
+      "attemptedAt": "2026-12-23T23:29:46.448Z"
     },
     {
       "id": "sunraysia-highway-gypsum-1790",
@@ -24273,7 +24273,7 @@
       "suburb": "Gypsum",
       "query": "Sunraysia Highway, Gypsum, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-23T00:15:23.201Z"
+      "attemptedAt": "2026-12-23T23:30:46.731Z"
     },
     {
       "id": "hallam-south-road-hampton-park-766",
@@ -24281,7 +24281,7 @@
       "suburb": "Hampton Park",
       "query": "Hallam South Road, Hampton Park, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:49:35.721Z"
+      "attemptedAt": "2026-12-23T23:29:34.037Z"
     },
     {
       "id": "banksia-street-heidelberg-heights-76",
@@ -24289,7 +24289,7 @@
       "suburb": "Heidelberg Heights",
       "query": "Banksia Street, Heidelberg Heights, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:32:26.482Z"
+      "attemptedAt": "2026-12-23T23:29:01.222Z"
     },
     {
       "id": "tomahawk-creek-road-irrewillipe-1844",
@@ -24297,7 +24297,7 @@
       "suburb": "Irrewillipe",
       "query": "Tomahawk Creek Road, Irrewillipe, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-23T00:16:42.807Z"
+      "attemptedAt": "2026-12-23T23:30:49.616Z"
     },
     {
       "id": "ararat-halls-gap-road-jallukar-25",
@@ -24305,7 +24305,7 @@
       "suburb": "Jallukar",
       "query": "Ararat-Halls Gap Road, Jallukar, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:31:10.056Z"
+      "attemptedAt": "2026-12-23T23:28:59.560Z"
     },
     {
       "id": "mckenzie-street-west-kangaroo-flat-1169",
@@ -24313,7 +24313,7 @@
       "suburb": "Kangaroo Flat",
       "query": "McKenzie Street West, Kangaroo Flat, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:59:42.676Z"
+      "attemptedAt": "2026-12-23T23:30:04.889Z"
     },
     {
       "id": "kulkyne-way-karadoc-1000",
@@ -24321,7 +24321,7 @@
       "suburb": "Karadoc",
       "query": "Kulkyne Way, Karadoc, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:55:26.918Z"
+      "attemptedAt": "2026-12-23T23:29:52.783Z"
     },
     {
       "id": "sturt-highway-karawinna-1770",
@@ -24329,7 +24329,7 @@
       "suburb": "Karawinna",
       "query": "Sturt Highway, Karawinna, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-23T00:14:54.660Z"
+      "attemptedAt": "2026-12-23T23:30:42.478Z"
     },
     {
       "id": "loddon-valley-highway-kerang-south-1039",
@@ -24337,7 +24337,7 @@
       "suburb": "Kerang South",
       "query": "Loddon Valley Highway, Kerang South, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:56:26.291Z"
+      "attemptedAt": "2026-12-23T23:29:54.298Z"
     },
     {
       "id": "hillcrest-avenue-kew-east-859",
@@ -24345,7 +24345,7 @@
       "suburb": "Kew East",
       "query": "Hillcrest Avenue, Kew East, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:51:56.132Z"
+      "attemptedAt": "2026-12-23T23:29:44.977Z"
     },
     {
       "id": "western-highway-kinimakatka-1987",
@@ -24353,7 +24353,7 @@
       "suburb": "Kinimakatka",
       "query": "Western Highway, Kinimakatka, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-23T00:20:18.560Z"
+      "attemptedAt": "2026-12-23T23:31:02.654Z"
     },
     {
       "id": "dalmore-road-koo-wee-rup-442",
@@ -24361,7 +24361,7 @@
       "suburb": "Koo Wee Rup",
       "query": "Dalmore Road, Koo Wee Rup, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:41:32.833Z"
+      "attemptedAt": "2026-12-23T23:29:23.592Z"
     },
     {
       "id": "twentieth-street-koorlong-1871",
@@ -24369,7 +24369,7 @@
       "suburb": "Koorlong",
       "query": "Twentieth Street, Koorlong, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-23T00:17:22.415Z"
+      "attemptedAt": "2026-12-23T23:30:52.378Z"
     },
     {
       "id": "beaufort-skipton-road-lake-goldsmith-119",
@@ -24377,7 +24377,7 @@
       "suburb": "Lake Goldsmith",
       "query": "Beaufort-Skipton Road, Lake Goldsmith, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:33:31.294Z"
+      "attemptedAt": "2026-12-23T23:29:04.431Z"
     },
     {
       "id": "bass-highway-lang-lang-south-98",
@@ -24385,7 +24385,7 @@
       "suburb": "Lang Lang South",
       "query": "Bass Highway, Lang Lang South, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:32:59.169Z"
+      "attemptedAt": "2026-12-23T23:29:03.003Z"
     },
     {
       "id": "melba-highway-limestone-1179",
@@ -24393,7 +24393,7 @@
       "suburb": "Limestone",
       "query": "Melba Highway, Limestone, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:59:57.242Z"
+      "attemptedAt": "2026-12-23T23:30:06.344Z"
     },
     {
       "id": "western-highway-lochiel-1988",
@@ -24401,7 +24401,7 @@
       "suburb": "Lochiel",
       "query": "Western Highway, Lochiel, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-23T00:20:20.093Z"
+      "attemptedAt": "2026-12-23T23:31:04.216Z"
     },
     {
       "id": "mcivor-highway-longlea-1166",
@@ -24409,7 +24409,7 @@
       "suburb": "Longlea",
       "query": "McIvor Highway, Longlea, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:59:38.124Z"
+      "attemptedAt": "2026-12-23T23:30:03.513Z"
     },
     {
       "id": "portarlington-queenscliff-road-mannerim-1494",
@@ -24417,7 +24417,7 @@
       "suburb": "Mannerim",
       "query": "Portarlington-Queenscliff Road, Mannerim, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-23T00:08:00.634Z"
+      "attemptedAt": "2026-12-23T23:30:23.537Z"
     },
     {
       "id": "princes-highway-mckenzie-river-1550",
@@ -24425,7 +24425,7 @@
       "suburb": "Mckenzie River",
       "query": "Princes Highway, Mckenzie River, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-23T00:09:25.303Z"
+      "attemptedAt": "2026-12-23T23:30:31.113Z"
     },
     {
       "id": "oneills-road-melton-1420",
@@ -24433,7 +24433,7 @@
       "suburb": "Melton",
       "query": "ONeills Road, Melton, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-23T00:06:08.588Z"
+      "attemptedAt": "2026-12-23T23:30:21.954Z"
     },
     {
       "id": "ferris-road-melton-south-583",
@@ -24441,7 +24441,7 @@
       "suburb": "Melton South",
       "query": "Ferris Road, Melton South, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:45:01.771Z"
+      "attemptedAt": "2026-12-23T23:29:26.759Z"
     },
     {
       "id": "calder-highway-merbein-west-303",
@@ -24449,7 +24449,7 @@
       "suburb": "Merbein West",
       "query": "Calder Highway, Merbein West, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:38:04.225Z"
+      "attemptedAt": "2026-12-23T23:29:17.590Z"
     },
     {
       "id": "benetook-avenue-mildura-south-147",
@@ -24457,7 +24457,7 @@
       "suburb": "Mildura South",
       "query": "Benetook Avenue, Mildura South, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:34:13.123Z"
+      "attemptedAt": "2026-12-23T23:29:10.097Z"
     },
     {
       "id": "sixteenth-street-mildura-south-1678",
@@ -24465,7 +24465,7 @@
       "suburb": "Mildura South",
       "query": "Sixteenth Street, Mildura South, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-23T00:12:35.303Z"
+      "attemptedAt": "2026-12-23T23:30:37.724Z"
     },
     {
       "id": "walnut-avenue-mildura-south-1913",
@@ -24473,7 +24473,7 @@
       "suburb": "Mildura South",
       "query": "Walnut Avenue, Mildura South, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-23T00:18:28.051Z"
+      "attemptedAt": "2026-12-23T23:30:56.828Z"
     },
     {
       "id": "western-highway-miram-south-2001",
@@ -24481,7 +24481,7 @@
       "suburb": "Miram South",
       "query": "Western Highway, Miram South, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-23T00:20:39.611Z"
+      "attemptedAt": "2026-12-23T23:31:10.445Z"
     },
     {
       "id": "keys-road-moorabbin-east-962",
@@ -24489,7 +24489,7 @@
       "suburb": "Moorabbin East",
       "query": "Keys Road, Moorabbin East, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:54:29.251Z"
+      "attemptedAt": "2026-12-23T23:29:51.214Z"
     },
     {
       "id": "echuca-mooroopna-road-mooroopna-north-517",
@@ -24497,7 +24497,7 @@
       "suburb": "Mooroopna North",
       "query": "Echuca-Mooroopna Road, Mooroopna North, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:43:24.630Z"
+      "attemptedAt": "2026-12-23T23:29:25.166Z"
     },
     {
       "id": "western-highway-mount-langi-ghiran-1989",
@@ -24505,7 +24505,7 @@
       "suburb": "Mount Langi Ghiran",
       "query": "Western Highway, Mount Langi Ghiran, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-23T00:20:21.663Z"
+      "attemptedAt": "2026-12-23T23:31:05.717Z"
     },
     {
       "id": "midland-highway-mount-prospect-1229",
@@ -24513,7 +24513,7 @@
       "suburb": "Mount Prospect",
       "query": "Midland Highway, Mount Prospect, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-23T00:01:20.338Z"
+      "attemptedAt": "2026-12-23T23:30:12.209Z"
     },
     {
       "id": "townsend-road-newcomb-1853",
@@ -24521,7 +24521,7 @@
       "suburb": "Newcomb",
       "query": "Townsend Road, Newcomb, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-23T00:16:56.468Z"
+      "attemptedAt": "2026-12-23T23:30:51.055Z"
     },
     {
       "id": "mooroopna-murchison-road-old-toolamba-1256",
@@ -24529,7 +24529,7 @@
       "suburb": "Old Toolamba",
       "query": "Mooroopna-Murchison Road, Old Toolamba, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-23T00:02:00.426Z"
+      "attemptedAt": "2026-12-23T23:30:13.579Z"
     },
     {
       "id": "mallee-highway-panitya-1100",
@@ -24537,7 +24537,7 @@
       "suburb": "Panitya",
       "query": "Mallee Highway, Panitya, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:57:58.827Z"
+      "attemptedAt": "2026-12-23T23:30:00.406Z"
     },
     {
       "id": "rhodes-parade-pascoe-vale-1604",
@@ -24545,7 +24545,7 @@
       "suburb": "Pascoe Vale",
       "query": "Rhodes Parade, Pascoe Vale, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-23T00:10:46.699Z"
+      "attemptedAt": "2026-12-23T23:30:34.802Z"
     },
     {
       "id": "murray-valley-highway-pederick-1304",
@@ -24553,7 +24553,7 @@
       "suburb": "Pederick",
       "query": "Murray Valley Highway, Pederick, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-23T00:03:13.262Z"
+      "attemptedAt": "2026-12-23T23:30:16.927Z"
     },
     {
       "id": "murray-valley-highway-piambie-1329",
@@ -24561,7 +24561,7 @@
       "suburb": "Piambie",
       "query": "Murray Valley Highway, Piambie, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-23T00:03:50.132Z"
+      "attemptedAt": "2026-12-23T23:30:18.605Z"
     },
     {
       "id": "calder-freeway-ravenswood-south-274",
@@ -24569,7 +24569,7 @@
       "suburb": "Ravenswood South",
       "query": "Calder Freeway, Ravenswood South, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:37:21.495Z"
+      "attemptedAt": "2026-12-23T23:29:14.402Z"
     },
     {
       "id": "bendigo-pyramid-hill-road-raywood-143",
@@ -24577,7 +24577,7 @@
       "suburb": "Raywood",
       "query": "Bendigo-Pyramid Hill Road, Raywood, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:34:07.176Z"
+      "attemptedAt": "2026-12-23T23:29:07.408Z"
     },
     {
       "id": "murray-valley-highway-red-bluff-1333",
@@ -24585,7 +24585,7 @@
       "suburb": "Red Bluff",
       "query": "Murray Valley Highway, Red Bluff, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-23T00:03:56.551Z"
+      "attemptedAt": "2026-12-23T23:30:20.392Z"
     },
     {
       "id": "henty-highway-riverside-819",
@@ -24593,7 +24593,7 @@
       "suburb": "Riverside",
       "query": "Henty Highway, Riverside, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:50:56.376Z"
+      "attemptedAt": "2026-12-23T23:29:40.546Z"
     },
     {
       "id": "seymour-pyalong-road-seymour-1664",
@@ -24601,7 +24601,7 @@
       "suburb": "Seymour",
       "query": "Seymour-Pyalong Road, Seymour, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-23T00:12:14.947Z"
+      "attemptedAt": "2026-12-23T23:30:36.357Z"
     },
     {
       "id": "stanley-road-silver-creek-1741",
@@ -24609,7 +24609,7 @@
       "suburb": "Silver Creek",
       "query": "Stanley Road, Silver Creek, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-23T00:14:11.053Z"
+      "attemptedAt": "2026-12-23T23:30:40.896Z"
     },
     {
       "id": "blackshaws-road-spotswood-174",
@@ -24617,7 +24617,7 @@
       "suburb": "Spotswood",
       "query": "Blackshaws Road, Spotswood, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:34:52.978Z"
+      "attemptedAt": "2026-12-23T23:29:11.444Z"
     },
     {
       "id": "bridgewater-road-trewalla-208",
@@ -24625,7 +24625,7 @@
       "suburb": "Trewalla",
       "query": "Bridgewater Road, Trewalla, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:35:43.776Z"
+      "attemptedAt": "2026-12-23T23:29:12.906Z"
     },
     {
       "id": "princes-freeway-tynong-north-1512",
@@ -24633,7 +24633,7 @@
       "suburb": "Tynong North",
       "query": "Princes Freeway, Tynong North, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-23T00:08:27.456Z"
+      "attemptedAt": "2026-12-23T23:30:27.747Z"
     },
     {
       "id": "princes-freeway-tynong-1511",
@@ -24641,7 +24641,7 @@
       "suburb": "Tynong",
       "query": "Princes Freeway, Tynong, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-23T00:08:26.132Z"
+      "attemptedAt": "2026-12-23T23:30:26.415Z"
     },
     {
       "id": "mallee-highway-wagant-1102",
@@ -24649,7 +24649,7 @@
       "suburb": "Wagant",
       "query": "Mallee Highway, Wagant, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:58:01.646Z"
+      "attemptedAt": "2026-12-23T23:30:01.955Z"
     },
     {
       "id": "colac-ballarat-road-weering-398",
@@ -24657,7 +24657,7 @@
       "suburb": "Weering",
       "query": "Colac-Ballarat  Road, Weering, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:40:27.136Z"
+      "attemptedAt": "2026-12-23T23:29:22.161Z"
     },
     {
       "id": "western-highway-windermere-1974",
@@ -24665,7 +24665,7 @@
       "suburb": "Windermere",
       "query": "Western Highway, Windermere, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-23T00:19:59.035Z"
+      "attemptedAt": "2026-12-23T23:30:59.694Z"
     },
     {
       "id": "hamilton-highway-wingeel-767",
@@ -24673,7 +24673,7 @@
       "suburb": "Wingeel",
       "query": "Hamilton  Highway, Wingeel, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:49:37.225Z"
+      "attemptedAt": "2026-12-23T23:29:35.371Z"
     },
     {
       "id": "winton-glenrowan-road-winton-north-2055",
@@ -24681,7 +24681,7 @@
       "suburb": "Winton North",
       "query": "Winton-Glenrowan Road, Winton North, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-23T00:22:00.681Z"
+      "attemptedAt": "2026-12-23T23:31:12.001Z"
     },
     {
       "id": "henty-highway-wonwondah-north-820",
@@ -24689,7 +24689,7 @@
       "suburb": "Wonwondah North",
       "query": "Henty Highway, Wonwondah North, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:50:57.698Z"
+      "attemptedAt": "2026-12-23T23:29:41.884Z"
     },
     {
       "id": "bendigo-pyramid-hill-road-woodvale-144",
@@ -24697,7 +24697,7 @@
       "suburb": "Woodvale",
       "query": "Bendigo-Pyramid Hill Road, Woodvale, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:34:08.721Z"
+      "attemptedAt": "2026-12-23T23:29:08.757Z"
     },
     {
       "id": "calder-highway-yatpool-281",
@@ -24705,7 +24705,7 @@
       "suburb": "Yatpool",
       "query": "Calder Highway, Yatpool, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:37:32.131Z"
+      "attemptedAt": "2026-12-23T23:29:16.026Z"
     },
     {
       "id": "colac-forrest-road-yeodene-397",
@@ -24713,7 +24713,7 @@
       "suburb": "Yeodene",
       "query": "Colac Forrest Road, Yeodene, Victoria, Australia",
       "reason": "No geocoder match",
-      "attemptedAt": "2026-12-22T23:40:25.694Z"
+      "attemptedAt": "2026-12-23T23:29:20.626Z"
     }
   ]
 }
